@@ -56,6 +56,7 @@ export const nav = {
   label: "Primary",
   items: [
     { label: "Work", href: "#work", spy: "work", number: "01" },
+    { label: "Engineering", href: "#engineering", spy: "engineering" },
     { label: "Stack", href: "#stack", spy: "stack", number: "03" },
     { label: "Experience", href: "#roles", spy: "roles", number: "04" },
     { label: "About", href: "#about", spy: "about", number: "05" },
@@ -75,7 +76,7 @@ export const nav = {
 
 export const hero = {
   kicker: ["Senior full-stack product engineer", "12+ years programming"],
-  title: "I build the software behind everyday business.",
+  title: "I build software for the people who design, make, and deliver things.",
   ledeLead: "From a dealer’s first order to the delivery.",
   lede: "I’m Ishaq Yusuf, a senior full-stack product engineer and lead developer of GND Millwork’s operations platform. Step through an order in it below.",
   capabilitiesLabel: "What I build",
@@ -567,6 +568,10 @@ export const about = {
   facts: [
     { label: "Location", value: profile.location },
     { label: "Background", value: "Self-taught · 12+ years programming" },
+    {
+      label: "Education",
+      value: "B.Eng. in Mechanical Engineering\nUniversity of Ilorin, 2013–2019",
+    },
     { label: "Focus", value: "Next.js, React, TypeScript, Node.js" },
   ] satisfies Fact[],
   emailLabel: "Email",

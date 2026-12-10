@@ -2359,6 +2359,87 @@ body:has(.showcase) {
   color: var(--text-2);
 }
 
+/* Engineering projects */
+.showcase .engineering {
+  scroll-margin-top: 100px;
+}
+.showcase .engineering h2 {
+  margin-bottom: clamp(24px, 4vw, 48px);
+  font-size: clamp(2rem, 1.35rem + 2.7vw, 3.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+.showcase .engineering__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.8vw, 36px);
+}
+.showcase .engineering__entry {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.showcase .engineering__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: #f8f8f4;
+}
+.showcase .engineering__entry:first-child .engineering__media {
+  background: #0d221e;
+}
+.showcase .engineering__entry:last-child .engineering__media {
+  background: #eeeae0;
+}
+.showcase .engineering__media img {
+  object-fit: contain;
+}
+.showcase .engineering__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.showcase .engineering__field {
+  color: var(--text-3);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+.showcase .engineering__entry h3 {
+  margin: 6px 0 9px;
+  font-size: clamp(1.2rem, 1rem + 0.55vw, 1.65rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.showcase .engineering__description {
+  max-width: 52ch;
+  color: var(--text-2);
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+.showcase .engineering__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: auto;
+  padding-top: 4px;
+  color: var(--signal);
+  font-size: 0.88rem;
+  font-weight: 640;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 735px) {
+  .showcase .engineering__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Capabilities */
 .showcase .caps-grid {
   display: grid;
@@ -2521,6 +2602,7 @@ body:has(.showcase) {
   font-weight: 500;
   min-width: 0;
   overflow-wrap: anywhere;
+  white-space: pre-line;
 }
 .showcase .facts dd a {
   text-decoration-color: var(--line-2);

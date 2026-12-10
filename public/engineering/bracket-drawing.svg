@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 835" role="img" aria-labelledby="title desc">
+<title id="title">Wall-mounted sink bracket specimen drawing</title>
+<desc id="desc">Dimensioned side and top views of baseline and gusseted brackets.</desc>
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5"
+ orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+  <path d="M0 1 L7 3.5 L0 6 Z" fill="#365670"/>
+</marker>
+</defs>
+<style>
+text { font-family: system-ui, sans-serif; fill: #172c3a; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { font-size: 16px; fill: #466070; }
+.tag { font-size: 12px; letter-spacing: 1.65px; font-weight: 700; fill: #285b67; }
+.card { fill: #fff; stroke: #ccd9de; }
+.name { font-size: 24px; font-weight: 700; }
+.dimtext { font-size: 14px; font-weight: 650; fill: #365670; text-anchor: middle; }
+.note { font-size: 13px; fill: #466070; }
+.profile { fill: #dcebf0; stroke: #152f40; stroke-width: 2; stroke-linejoin: round; }
+.web { fill: #aad4c6; stroke: #152f40; stroke-width: 2; stroke-linejoin: round; }
+.edge { stroke: #152f40; stroke-width: 1.65; }
+.hidden { stroke: #285b67; stroke-width: 1.4; stroke-dasharray: 6 4; }
+.center { stroke: #7e9399; stroke-dasharray: 12 4 2 4; }
+.ext { stroke: #8ba0ac; stroke-width: 0.85; }
+.dim { stroke: #365670; stroke-width: 1; marker-start: url(#arrow); marker-end: url(#arrow); }
+.leader { stroke: #365670; stroke-width: 1; fill: none; marker-end: url(#arrow); }
+</style>
+<rect width="1210" height="835" fill="#f3f7f8"/>
+<rect width="1210" height="9" fill="#285b67"/>
+<text x="30" y="41" class="tag" >SB-001  /  ILLUSTRATIVE SPECIMEN</text>
+<text x="30" y="83" class="title" >Wall-mounted sink bracket</text>
+<text x="30" y="114" class="subtitle" >Baseline and gusseted concepts  ·  Dimensions in mm  ·  Do not scale</text>
+<rect x="30" y="144" width="563" height="590" rx="12" class="card"/>
+<text x="54" y="179" class="name" >Baseline</text>
+<text x="54" y="204" class="tag" >SIDE VIEW  ·  XZ</text>
+<text x="54" y="584" class="tag" >TOP VIEW  ·  XY</text>
+<polygon points="111,273.2 121.32,273.2 121.32,299 430.92,299 430.92,311.9 121.32,311.9 121.32,492.5 111,492.5" class="profile"/>
+<line x1="121.32" y1="239" x2="121.32" y2="270.2" class="ext"/>
+<line x1="430.92" y1="239" x2="430.92" y2="296" class="ext"/>
+<line x1="121.32" y1="234" x2="430.92" y2="234" class="dim"/>
+<text x="276.12" y="227" class="dimtext" >240</text>
+<line x1="73" y1="273.2" x2="108" y2="273.2" class="ext"/>
+<line x1="73" y1="492.5" x2="108" y2="492.5" class="ext"/>
+<line x1="77" y1="273.2" x2="77" y2="492.5" class="dim"/>
+<text x="70" y="382.85" class="dimtext" transform="rotate(-90 70 382.85)">170</text>
+<line x1="157.32" y1="273.2" x2="124.32" y2="273.2" class="ext"/>
+<line x1="157.32" y1="299" x2="170.32" y2="299" class="ext"/>
+<line x1="161.32" y1="273.2" x2="161.32" y2="299" class="dim"/>
+<text x="154.32" y="286.1" class="dimtext" transform="rotate(-90 154.32 286.1)">20</text>
+<text x="454.92" y="357.9" class="note" >10 arm thick</text>
+<path d="M454.92 362.9 h-9 L418.92 311.9" class="leader"/>
+<text x="207.32" y="487.5" class="note" >8 wall thick</text>
+<path d="M207.32 492.5 h-9 L116.16 492.5" class="leader"/>
+<polygon points="111,616.3 430.92,616.3 430.92,693.7 111,693.7" class="profile"/>
+<line x1="121.32" y1="616.3" x2="121.32" y2="693.7" class="edge"/>
+<line x1="101" y1="655" x2="444.92" y2="655" class="center"/>
+<line x1="73" y1="616.3" x2="108" y2="616.3" class="ext"/>
+<line x1="73" y1="693.7" x2="108" y2="693.7" class="ext"/>
+<line x1="77" y1="616.3" x2="77" y2="693.7" class="dim"/>
+<text x="70" y="655" class="dimtext" transform="rotate(-90 70 655)">60</text>
+<rect x="617" y="144" width="563" height="590" rx="12" class="card"/>
+<text x="641" y="179" class="name" >Gusseted</text>
+<text x="641" y="204" class="tag" >SIDE VIEW  ·  XZ</text>
+<text x="641" y="584" class="tag" >TOP VIEW  ·  XY</text>
+<polygon points="698,273.2 708.32,273.2 708.32,299 1017.92,299 1017.92,311.9 708.32,311.9 708.32,492.5 698,492.5" class="profile"/>
+<line x1="708.32" y1="239" x2="708.32" y2="270.2" class="ext"/>
+<line x1="1017.92" y1="239" x2="1017.92" y2="296" class="ext"/>
+<line x1="708.32" y1="234" x2="1017.92" y2="234" class="dim"/>
+<text x="863.12" y="227" class="dimtext" >240</text>
+<line x1="660" y1="273.2" x2="695" y2="273.2" class="ext"/>
+<line x1="660" y1="492.5" x2="695" y2="492.5" class="ext"/>
+<line x1="664" y1="273.2" x2="664" y2="492.5" class="dim"/>
+<text x="657" y="382.85" class="dimtext" transform="rotate(-90 657 382.85)">170</text>
+<line x1="744.32" y1="273.2" x2="711.32" y2="273.2" class="ext"/>
+<line x1="744.32" y1="299" x2="757.32" y2="299" class="ext"/>
+<line x1="748.32" y1="273.2" x2="748.32" y2="299" class="dim"/>
+<text x="741.32" y="286.1" class="dimtext" transform="rotate(-90 741.32 286.1)">20</text>
+<text x="1041.92" y="357.9" class="note" >10 arm thick</text>
+<path d="M1041.92 362.9 h-9 L1005.92 311.9" class="leader"/>
+<text x="794.32" y="487.5" class="note" >8 wall thick</text>
+<path d="M794.32 492.5 h-9 L703.16 492.5" class="leader"/>
+<polygon points="698,616.3 1017.92,616.3 1017.92,693.7 698,693.7" class="profile"/>
+<line x1="708.32" y1="616.3" x2="708.32" y2="693.7" class="edge"/>
+<line x1="688" y1="655" x2="1031.92" y2="655" class="center"/>
+<line x1="660" y1="616.3" x2="695" y2="616.3" class="ext"/>
+<line x1="660" y1="693.7" x2="695" y2="693.7" class="ext"/>
+<line x1="664" y1="616.3" x2="664" y2="693.7" class="dim"/>
+<text x="657" y="655" class="dimtext" transform="rotate(-90 657 655)">60</text>
+<polygon points="708.32,311.9 940.52,311.9 708.32,466.7" class="web"/>
+<line x1="708.32" y1="544" x2="708.32" y2="495.5" class="ext"/>
+<line x1="940.52" y1="544" x2="940.52" y2="314.9" class="ext"/>
+<line x1="708.32" y1="539" x2="940.52" y2="539" class="dim"/>
+<text x="824.42" y="532" class="dimtext" >180</text>
+<line x1="994.92" y1="311.9" x2="943.52" y2="311.9" class="ext"/>
+<line x1="994.92" y1="466.7" x2="711.32" y2="466.7" class="ext"/>
+<line x1="998.92" y1="311.9" x2="998.92" y2="466.7" class="dim"/>
+<text x="991.92" y="389.3" class="dimtext" transform="rotate(-90 991.92 389.3)">120</text>
+<line x1="708.32" y1="649.84" x2="940.52" y2="649.84" class="hidden"/>
+<line x1="708.32" y1="660.16" x2="940.52" y2="660.16" class="hidden"/>
+<text x="975.52" y="720" class="note" >8 centered web</text>
+<path d="M975.52 725 h-9 L932.52 660.16" class="leader"/>
+<text x="30" y="774" class="subtitle" >Geometry only. Anchor pattern, joints and manufacturing details are pending.</text>
+<text x="30" y="802" class="note" >Axes: +X away from wall, +Y across bracket, +Z upward. Dashed lines show the web below the arm.</text>
+<text x="1179" y="802" class="tag" text-anchor="end">SHEET 1 / 1</text>
+</svg>
