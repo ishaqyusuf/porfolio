@@ -5,12 +5,12 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react"
 import type { FocusEvent } from "react"
 
 import { ExternalAnchor, Icon } from "@/components/showcase/icon"
+import { LogoMark } from "@/components/showcase/logo"
 import { ThemeSwitch } from "@/components/showcase/theme-switch"
 import type { ExternalLink, NavItem } from "@/lib/portfolio/types"
 
 type SiteHeaderProps = {
   name: string
-  initials: string
   label: string
   items: NavItem[]
   blog: ExternalLink
@@ -44,7 +44,6 @@ const isScrolledOnServer = () => false
 
 export function SiteHeader({
   name,
-  initials,
   label,
   items,
   blog,
@@ -160,9 +159,7 @@ export function SiteHeader({
       <div className="wrap">
         <nav ref={pillRef} className="pill" aria-label={label}>
           <a className="brand" href="#top">
-            <span className="mark" aria-hidden="true">
-              {initials}
-            </span>
+            <LogoMark className="mark" />
             <span className="brand__name">{name}</span>
           </a>
           <ul className="pill__links">

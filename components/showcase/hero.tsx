@@ -1,6 +1,7 @@
 import { Fragment } from "react"
 
 import { ExternalAnchor, Icon } from "@/components/showcase/icon"
+import { LogoMark } from "@/components/showcase/logo"
 import { hero, links, nav, profile } from "@/lib/portfolio/content"
 
 const orbitSlots = ["o1", "o2", "o3", "o4", "o5", "o6", "o7", "o8"]
@@ -86,7 +87,7 @@ function MonogramPlate() {
         <circle cx="120" cy="338.6" r="3.5" fill="#3A424F" />
       </svg>
       <div className="plate__mark">
-        <span>{profile.initials}</span>
+        <LogoMark tile={false} />
       </div>
       <ul className="orbit">
         {hero.orbit.map((chip, i) => (

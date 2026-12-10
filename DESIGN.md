@@ -39,8 +39,8 @@ A dark product exhibition with adamspro.dev-level structure: floating pill nav, 
 
 ## Structure
 
-1. **Header** (`nav-shell` → `pill`): IY mark + name, Work · Stack · Experience · About · Contact · Blog, "Open to remote" status, Hire me. Below 960px the links collapse into a menu button and sheet.
-2. **Hero:** mono kicker, headline, lede, 2×2 capability grid, actions (Step through an order, Hire me, Read the CV), location + email; right side an IY monogram plate with orbiting stack chips.
+1. **Header** (`nav-shell` → `pill`): Cursor mark + name, Work · Stack · Experience · About · Contact · Blog, "Open to remote" status, Hire me. Below 960px the links collapse into a menu button and sheet.
+2. **Hero:** mono kicker, headline, lede, 2×2 capability grid, actions (Step through an order, Hire me, Read the CV), location + email; right side a monogram plate (Cursor mark, no tile) with orbiting stack chips.
 3. **Ticker:** mono project row (name · domain), horizontally scrollable on phones.
 4. **01 Selected work:** GND exhibit (meta chips, Sales/Payments/Dispatch stepper, browser-framed illustrative app, phone for dispatch, full-scope disclosure) and afterservice (static 4-step flow, copy, browser-framed contact log and board, stack footer).
 5. **02 Product labs:** 12-column grid alternating 7/5 and 5/7.
@@ -57,6 +57,13 @@ Breakpoints: 1100 (stack exhibits and panels; hide the nav status text), 960 (me
 - **After about 12px of scroll** it becomes the floating pill: content insets to `8px 8px 8px 10px`, and a separate `::before` layer (field fill, hairline border, soft shadow, 999px radius) fades in and settles from `scale(.97, .82)` to full size. 450ms, `--ease`; reverses on the way back up. Only opacity, transform and the small padding shift animate.
 - `SiteHeader` reads `scrollY > 12` through `useSyncExternalStore` (server snapshot = flush, so hydration never mismatches) and writes `data-scrolled`. Transitions are gated on `data-ready`, set two frames after mount, so a reload mid-page shows the pill without animating into it. Before hydration a scroll-driven animation (`animation-timeline: scroll(root)`, where supported) keeps the flush nav from painting over content.
 - Reduced motion switches instantly. The mobile menu and sheet work in both states.
+
+## Logo
+
+"Cursor" mark, Workshop `porfolio/brand/logo` revision `3671417f-cb8d-451c-ae9a-df618ada5ce8` (05 · Cursor): the I is an amber text-cursor I-beam, the Y follows, drawn on a 64px grid.
+
+- `components/showcase/logo.tsx` → `LogoMark`: themed (`--field` tile with `--line-2` border, `--signal` beam, `--text` Y). 36px in the header, 60px on the About ID card, `tile={false}` inside the hero plate circle.
+- Static icons use a heavier, straight-capped beam on a fixed ink tile (`#0E1116`, beam `#F2B33D`, Y `#EEEAE2`): `app/icon.svg`, `app/favicon.ico` (16/32/48), `app/apple-icon.png` (180, square; iOS rounds it).
 
 ## Components
 

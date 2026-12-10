@@ -35,7 +35,6 @@ export default function Page() {
       </a>
       <SiteHeader
         name={profile.name}
-        initials={profile.initials}
         label={nav.label}
         items={nav.items}
         blog={nav.blog}

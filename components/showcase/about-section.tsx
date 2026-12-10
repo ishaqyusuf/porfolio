@@ -1,4 +1,5 @@
 import { Icon } from "@/components/showcase/icon"
+import { LogoMark } from "@/components/showcase/logo"
 import { Kicker } from "@/components/showcase/section-intro"
 import { about, links, profile } from "@/lib/portfolio/content"
 
@@ -16,9 +17,7 @@ export function AboutSection() {
           <div>
             <div className="id-card">
               <div className="id-card__top">
-                <span className="mark" aria-hidden="true">
-                  {profile.initials}
-                </span>
+                <LogoMark className="mark" />
                 <div>
                   <p className="id-card__name">{profile.name}</p>
                   <p className="id-card__role">{profile.role}</p>
