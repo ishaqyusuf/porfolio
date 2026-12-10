@@ -16,7 +16,7 @@ export type NavItem = {
   href: string
   /** Matches the `data-nav` key of the section it points to. */
   spy: string
-  number: string
+  number?: string
 }
 
 export type CapabilityIcon = "layers" | "layout" | "doc" | "clock"

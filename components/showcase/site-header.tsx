@@ -215,7 +215,8 @@ export function SiteHeader({
                   aria-current={ariaCurrent(item)}
                   onClick={closeMenuSheet}
                 >
-                  {item.label} <span>{item.number}</span>
+                  {item.label}
+                  {item.number && <span>{item.number}</span>}
                 </a>
               </li>
             ))}
