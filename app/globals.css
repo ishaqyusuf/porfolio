@@ -2467,7 +2467,8 @@ body:has(.showcase) {
   font-size: 0.6875rem;
   color: var(--text-3);
 }
-.showcase .cap h3 {
+.showcase .cap h3,
+.showcase .about__copy h3 {
   font-family: var(--display);
   font-weight: 600;
   font-size: 1.5rem;
@@ -2685,6 +2686,9 @@ body:has(.showcase) {
 }
 .showcase .about__copy h2 {
   max-width: 18ch;
+}
+.showcase .about__copy h3 {
+  margin-top: 2rem;
 }
 .showcase .about__copy p {
   margin-top: 1em;

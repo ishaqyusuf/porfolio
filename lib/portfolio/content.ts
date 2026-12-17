@@ -565,6 +565,13 @@ export const about = {
     "Most of my work sits close to real operations: sales workflows, order systems, customer portals, dashboards, payments, print and PDF flows, notifications, jobs, and business-specific tooling.",
     "I work remotely and I’m open to relocation across the Middle East.",
   ],
+  security: {
+    title: "Cybersecurity & reverse engineering",
+    paragraphs: [
+      "I’m learning how to review the security of the apps I build. In HalaalVest, I’m interested in how the API checks that a member can only read records from their own cooperative.",
+      "On Android, I’m learning to use JADX to compare debug and release builds of my Expo apps. I want to see which permissions each build requests and which components other apps can open.",
+    ],
+  },
   facts: [
     { label: "Location", value: profile.location },
     { label: "Background", value: "Self-taught · 12+ years programming" },
