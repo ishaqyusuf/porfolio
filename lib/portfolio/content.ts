@@ -57,6 +57,7 @@ export const nav = {
   items: [
     { label: "Work", href: "#work", spy: "work", number: "01" },
     { label: "Engineering", href: "#engineering", spy: "engineering" },
+    { label: "Security", href: "#security", spy: "security" },
     { label: "Stack", href: "#stack", spy: "stack", number: "03" },
     { label: "Experience", href: "#roles", spy: "roles", number: "04" },
     { label: "About", href: "#about", spy: "about", number: "05" },
@@ -451,6 +452,31 @@ export const labs: ProductLab[] = [
   },
 ]
 
+export const security = {
+  intro:
+    "I build the systems that decide who gets in, what they can see and when access ends. My reverse engineering focus is Android, where the final APK can tell a different story from the source code.",
+  authorization:
+    "A cooperative admin can also be a member. I check the active membership on the server before returning cooperative-wide figures.",
+  cases: [
+    {
+      label: "GND · Dealer onboarding",
+      title: "When a replacement invite fails",
+      body: "I store a hash of each invitation token. The existing link stays valid until the email provider accepts its replacement. If the send fails, the new link is revoked instead.",
+    },
+    {
+      label: "Android · Reverse engineering",
+      title: "Inside the release APK",
+      body: "An Android dependency can add permissions during the build. In JADX, the packaged manifest shows what the app requests. The decompiled code helps trace those permissions back to the library.",
+    },
+  ],
+  tools: [
+    { name: "JADX", icon: "jadx.png" },
+    { name: "HTTP Toolkit", icon: "http.png" },
+    { name: "Semgrep", icon: "sem.svg" },
+    { name: "OWASP Threat Dragon", icon: "dragon.svg" },
+  ],
+}
+
 /* 03 Capabilities */
 
 export const stackIntro: SectionIntro = {
@@ -565,13 +591,6 @@ export const about = {
     "Most of my work sits close to real operations: sales workflows, order systems, customer portals, dashboards, payments, print and PDF flows, notifications, jobs, and business-specific tooling.",
     "I work remotely and I’m open to relocation across the Middle East.",
   ],
-  security: {
-    title: "Cybersecurity & reverse engineering",
-    paragraphs: [
-      "I’m learning how to review the security of the apps I build. In HalaalVest, I’m interested in how the API checks that a member can only read records from their own cooperative.",
-      "On Android, I’m learning to use JADX to compare debug and release builds of my Expo apps. I want to see which permissions each build requests and which components other apps can open.",
-    ],
-  },
   facts: [
     { label: "Location", value: profile.location },
     { label: "Background", value: "Self-taught · 12+ years programming" },

@@ -80,12 +80,6 @@ export function AboutSection() {
             {about.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
-            <section id="security" aria-labelledby="security-title">
-              <h3 id="security-title">{about.security.title}</h3>
-              {about.security.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </section>
           </div>
         </div>
       </div>

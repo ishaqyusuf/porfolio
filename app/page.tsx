@@ -9,6 +9,7 @@ import { Hero } from "@/components/showcase/hero"
 import { LabsSection } from "@/components/showcase/labs-section"
 import { ProjectTicker } from "@/components/showcase/project-ticker"
 import { RolesSection } from "@/components/showcase/roles-section"
+import { SecuritySection } from "@/components/showcase/security-section"
 import { SiteHeader } from "@/components/showcase/site-header"
 import { WorkSection } from "@/components/showcase/work-section"
 import { links, nav, profile } from "@/lib/portfolio/content"
@@ -53,6 +54,7 @@ export default function Page() {
         <WorkSection />
         <LabsSection />
         <EngineeringSection />
+        <SecuritySection />
         <CapabilitiesSection />
         <RolesSection />
         <AboutSection />
